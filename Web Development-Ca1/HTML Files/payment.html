@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Payment</title>
+    <meta charset='utf-8'>
+  <meta name="discription" content="payment">
+  <meta name="author" content="Leah Flanagan">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/ca1.css" >
+
+  </head>
+  <body class="main">
+    <main>
+    <header>
+    <picture>
+        <source srcset="../photos/BannerAside/logo.webp" type="image/webp">
+        <source srcset="../photos/BannerAside/logo.png" type="image/png">
+        <source srcset="../photos/BannerAside/logo.gif" type="image/gif">
+        <img class="logo" id="jump" src="../photos/BannerAside/logo.jpg" alt="The Storybook Logo">
+    </picture>
+   
+        <nav>
+            <div  class="left">
+            <a class="home" href="../Index.html">Home</a> | <a href="../Index.html">About us</a> | <a href="mailto:T00296664@mymtu.ie">Contact us</a>
+            </div>  
+              <div class="right" >
+              <input class="search" name="search" type="search" placeholder="Search" size="20" maxlength="60">
+              </div>
+        </nav>
+    </header> 
+    
+<figure class="right">
+           <picture>
+               <source srcset="../photos/One of my patients is a vampire.webp" type="image/webp">
+               <source srcset="../photos/One of my patients is a vampire.png" type="image/png">
+               <img class="bookaside" src="../photos/One of my patients is a vampire.jpg" alt="Book 2">
+           </picture>
+                <p class="bookinfo">The book you are purchecing is called</p>
+               <h1 class="bookinfo"><span class="color">One of my Patients is a Vampire</span><br>By Abigale Moyer</h1>
+               <h2 id="pay">Payment</h2>
+</figure>   
+     
+  <div class="clearb"></div>
+  
+<section>
+    <fieldset>
+    <legend>Personal Details</legend> 
+     <div class="row">     
+         <label class="label">Name <span class="red">*</span>: </label><input name="fullname" type="text" size="20" maxlength="20"><br>
+    </div>
+    
+    <div class="row">
+         <label class="label">Address 1 <span class="red">*</span>: </label><input name="address1" type="text" size="20" maxlength="20"><br>
+    </div> 
+    
+    <div class="row">   
+         <label class="label">Address 2: </label><input name="address2" type="text" size="20" maxlength="20"><br>
+    </div> 
+    
+    <div class="row">  
+         <label class="label">Town <span class="red">*</span>: </label><input name="town" type="text" size="20" maxlength="20"><br>
+    </div> 
+    
+    <div class="row">    
+         <label class="label">City <span class="red">*</span>: </label><input name="city" type="text" size="20" maxlength="20"><br>
+    </div>
+    
+    <div class="row">    
+         <label class="label">Phone Number <span class="red">*</span>: </label><input name="city" type="tel" placeholder="+353" size="20" maxlength="10"><br>
+    </div>
+    
+    <div class="row">    
+         <label class="label">Email <span class="red">*</span>: </label><input name="email" type="email" size="20" maxlength="20"><br>
+    </div>
+    </fieldset>
+    
+       <br><br>
+      
+     
+    <fieldset> 
+    <legend>Card Details</legend>
+    
+    <div class="row">
+    <label id="paycard" for="card">Select a Payment Option:</label>
+    <select name="card" id="card">
+        <option value="Visa" selected="selected">Visa</option>
+        <option value="Apple">Apple pay</option>
+        <option value="Google">Google pay</option>
+    </select>
+    </div>
+
+    <div class="row">
+        <label class="label">Name on Card <span class="red">*</span>:</label><input name="cardname" type="text" size="20" maxlength="20">
+    </div>
+    
+    <div class="row">
+         <label class="label">Card Number <span class="red">*</span>: </label><input name="cardnumber" type="number" size="20" maxlength="20"><br>
+    </div> 
+    
+    <div class="row">   
+         <label class="label">PPS <span class="red">*</span>: </label><input name="pps" type="number"  size="20" maxlength="3"><br>
+    </div> 
+    
+    <div class="row">  
+         <label class="label">Expiry <span class="red">*</span>: </label><input name="expiry" type="text" placeholder="00 / 00" size="20" maxlength="5"><br>
+    </div> 
+    
+    <div class="row">    
+         <label class="label">Postal Code <span class="red">*</span>: </label><input name="postalcode" type="text" size="20" maxlength="20"><br>
+    </div>
+    </fieldset>
+    
+<br><br>
+
+    <section class="left" id="yes">
+        <label><strong>Would you like to save your payment details for future purcheces?</strong></label><br><br>
+            <input type="checkbox" name="pay" id="yes" value="yes">            
+        <label id="yes" for="yes"><strong>If</strong> yes tick the box</label><br>
+     </section>   
+     
+     <section>
+        <a  href="confirmation.html"><button class="button-select left">Submit</button></a>
+        <button class="button-inactive left" >Reset</button>
+    </section>
+</section>
+
+
+
+    <div style="clear:both"></div>
+    
+    <br><hr><br>
+    <footer>
+    <div>
+    <a href="#jump"><button>Top</button></a>
+    </div>
+    
+    <div>
+    <a href="sitemap.html">Site map</a>
+    <p>&copy;2026 The Storybook. All Rights Reserved. </p>
+    </div>
+    
+    </footer>
+    </main>
+  </body>
+</html>
