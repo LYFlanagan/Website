@@ -46,7 +46,7 @@ p, li, td {font-family:var(--primary-font);
 .main a:hover {color:var(--secondary-color);
                     text-decoration: none;}
 
-.button-select a:link{color:var(--white)
+.button-select a:link, a:visited{color:var(--white)
 
 .left{float:left}
 .right{float:right}
