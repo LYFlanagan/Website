@@ -45,7 +45,9 @@ p, li, td {font-family:var(--primary-font);
                              text-decoration: none;}
 .main a:hover {color:var(--secondary-color);
                     text-decoration: none;}
-        
+
+.button-select a:link{color:var(--white)
+
 .left{float:left}
 .right{float:right}
 .clearb{clear:both}
